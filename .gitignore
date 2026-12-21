@@ -1,0 +1,28 @@
+# Secrets & Environment
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+**/.venv/
+*.db
+*.sqlite3
+
+# Node / Frontend
+node_modules/
+**/node_modules/
+web/frontend/dist/
+
+# Runtime Uploads, Exports & Backups
+web/backend/uploads/
+web/backend/exports/
+ml_model/model_bundle_backups/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
