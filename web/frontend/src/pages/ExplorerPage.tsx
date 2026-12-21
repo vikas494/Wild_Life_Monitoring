@@ -114,8 +114,17 @@ export const ExplorerPage: React.FC<{ knownSpecies?: string[] }> = ({ knownSpeci
                     <td className="px-4 py-3">
                       <CategoryBadge category={b.prediction.category} isNoise={b.prediction.is_noise} />
                     </td>
-                    <td className="px-4 py-3 font-mono text-emerald-300">
-                      {b.prediction.top_predictions[0]?.species || "—"}
+                    <td className="px-4 py-3 text-emerald-300">
+                      <em className="italic">
+                        {b.prediction.top_predictions[0]?.scientific_name ||
+                          b.prediction.top_predictions[0]?.species ||
+                          "—"}
+                      </em>
+                      {b.prediction.top_predictions[0]?.common_name && (
+                        <span className="text-slate-400 ml-1">
+                          ({b.prediction.top_predictions[0].common_name})
+                        </span>
+                      )}
                     </td>
                     <td className="px-4 py-3">{(b.prediction.confidence * 100).toFixed(1)}%</td>
                     <td className="px-4 py-3 font-mono">{b.prediction.mahalanobis_distance.toFixed(2)}</td>

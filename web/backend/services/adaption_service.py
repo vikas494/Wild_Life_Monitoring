@@ -43,14 +43,23 @@ def build_ecological_prompt(
 ) -> str:
     top_preds = prediction.get("top_predictions", [])
     top_str = ", ".join(
-        f"{p['species']} ({p['probability']*100:.1f}%)" for p in top_preds[:3]
+        f"{p.get('scientific_name') or p['species']}"
+        + (f" ({p['common_name']})" if p.get("common_name") else "")
+        + f" [{p.get('taxonomic_rank', 'SPECIES')}: {p['probability']*100:.1f}%]"
+        for p in top_preds[:3]
     )
+    top0 = top_preds[0] if top_preds else {}
+    top_sci = top0.get("scientific_name") or top0.get("species", "unknown")
+    top_lineage = top0.get("lineage") or "N/A"
     mw = prediction.get("modality_weights", {})
     return (
-        "You are an expert wildlife bioacoustics and camera-trap ecologist. "
+        "You are an expert wildlife bioacoustics, camera-trap, and systematic taxonomy ecologist. "
         "Provide a concise 3-part scientific explanation for this observation:\n"
         "(a) Why the category was assigned (cite confidence, entropy, Mahalanobis distance vs threshold, Energy score, and modality weights).\n"
-        "(b) Ecological plausibility for the reported location, season, and time of day (incorporating the GBIF occurrence check).\n"
+        "(b) Ecological & Exact Subspecies Plausibility: Evaluate binomial/trinomial subspecies plausibility given the predicted scientific_name "
+        f"('{top_sci}') and location/season/time (e.g., if Panthera tigris is detected in India/Western Ghats, note the expected regional subspecies "
+        "Panthera tigris tigris), while clearly distinguishing what the vision/audio model directly classified vs. the geographic subspecies inference, "
+        "incorporating the GBIF occurrence check.\n"
         "(c) Recommended Human-in-the-Loop (HITL) action: Correct, Fix Label, or Not Possible -> Research Store.\n\n"
         f"Observation Title: {observation.get('title') or 'Untitled'}\n"
         f"Modalities Present: audio={observation.get('has_audio')}, image={observation.get('has_image')}\n"
@@ -58,6 +67,7 @@ def build_ecological_prompt(
         f"season={observation.get('season', 'unknown')}, time_of_day={observation.get('time_of_day', 'unknown')}\n"
         f"Assigned Category: {prediction.get('category')} | Environmental Noise Flag: {prediction.get('is_noise')}\n"
         f"Top Predictions: {top_str}\n"
+        f"Top Taxonomic Lineage: {top_lineage}\n"
         f"Bio-Signal Prob: {prediction.get('bio_signal_prob')} | Confidence: {prediction.get('confidence')} | Entropy: {prediction.get('entropy')}\n"
         f"Mahalanobis Distance: {prediction.get('mahalanobis_distance')} (Known Thresh: {prediction.get('maha_threshold')}, "
         f"Unfamiliar Thresh: {prediction.get('unfamiliar_maha_threshold')})\n"

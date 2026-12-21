@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import {
   Activity,
   BarChart3,
+  Compass,
   Database,
   FileSearch,
   FlaskConical,
@@ -17,16 +18,18 @@ import { ExplorerPage } from "./pages/ExplorerPage";
 import { ClustersPage } from "./pages/ClustersPage";
 import { HitlStoresPage } from "./pages/HitlStoresPage";
 import { AuditPage } from "./pages/AuditPage";
+import { GhostPopulationLabPage } from "./pages/GhostPopulationLabPage";
 
-type ViewId = "analyze" | "overview" | "explorer" | "clusters" | "hitl" | "audit";
+type ViewId = "analyze" | "overview" | "explorer" | "clusters" | "hitl" | "audit" | "ghost";
 
-const NAV_ITEMS: { id: ViewId; label: string; icon: React.ReactNode }[] = [
+const NAV_ITEMS: { id: ViewId; label: string; icon: React.ReactNode; badge?: string }[] = [
   { id: "analyze", label: "Analyze / Field Upload", icon: <UploadCloud className="w-4 h-4" /> },
   { id: "overview", label: "Overview & Trends", icon: <BarChart3 className="w-4 h-4" /> },
   { id: "explorer", label: "Observations Explorer", icon: <FileSearch className="w-4 h-4" /> },
   { id: "clusters", label: "Unknown Clusters", icon: <FlaskConical className="w-4 h-4" /> },
   { id: "hitl", label: "HITL Stores", icon: <Database className="w-4 h-4" /> },
   { id: "audit", label: "Model & Data Audit", icon: <ShieldCheck className="w-4 h-4" /> },
+  { id: "ghost", label: "Ghost Population Lab", icon: <Compass className="w-4 h-4" />, badge: "OFFLINE" },
 ];
 
 export function App() {
@@ -80,7 +83,12 @@ export function App() {
                   }`}
                 >
                   {item.icon}
-                  {item.label}
+                  <span className="flex-1 text-left">{item.label}</span>
+                  {item.badge && (
+                    <span className="text-[9px] px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 font-bold">
+                      {item.badge}
+                    </span>
+                  )}
                 </button>
               );
             })}
@@ -120,6 +128,7 @@ export function App() {
         {view === "clusters" && <ClustersPage />}
         {view === "hitl" && <HitlStoresPage />}
         {view === "audit" && <AuditPage />}
+        {view === "ghost" && <GhostPopulationLabPage />}
       </main>
     </div>
   );

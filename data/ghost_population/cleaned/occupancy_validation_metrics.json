@@ -1,0 +1,191 @@
+{
+  "naive_baseline": {
+    "roc_auc": 0.8903,
+    "brier_score": 0.2915,
+    "log_loss": 1.1065,
+    "ece": 0.3443,
+    "accuracy_at_0_5": 0.545
+  },
+  "static_bayes": {
+    "roc_auc": 0.9555,
+    "brier_score": 0.0814,
+    "log_loss": 0.2639,
+    "ece": 0.0091,
+    "accuracy_at_0_5": 0.8875
+  },
+  "dynamic_hmm_calibrated": {
+    "roc_auc": 0.9783,
+    "brier_score": 0.0561,
+    "log_loss": 0.1864,
+    "ece": 0.0126,
+    "accuracy_at_0_5": 0.9221
+  },
+  "markov_parameters": {
+    "persistence_rate": 0.7762,
+    "colonization_rate": 0.1595,
+    "temperature_T": 1.0,
+    "mean_alpha": 0.95
+  },
+  "regional_trends": {
+    "CAL": [
+      {
+        "region": "CENTRAL",
+        "wave": "W0",
+        "naive_rate": 0.1629,
+        "model_predicted": 0.5123,
+        "true_occupancy": 0.51
+      },
+      {
+        "region": "CENTRAL",
+        "wave": "W1",
+        "naive_rate": 0.1545,
+        "model_predicted": 0.5056,
+        "true_occupancy": 0.515
+      },
+      {
+        "region": "CENTRAL",
+        "wave": "W2",
+        "naive_rate": 0.1403,
+        "model_predicted": 0.4412,
+        "true_occupancy": 0.44
+      },
+      {
+        "region": "CENTRAL",
+        "wave": "W3",
+        "naive_rate": 0.1188,
+        "model_predicted": 0.4134,
+        "true_occupancy": 0.415
+      },
+      {
+        "region": "NORTH",
+        "wave": "W0",
+        "naive_rate": 0.1585,
+        "model_predicted": 0.4822,
+        "true_occupancy": 0.5
+      },
+      {
+        "region": "NORTH",
+        "wave": "W1",
+        "naive_rate": 0.1384,
+        "model_predicted": 0.4803,
+        "true_occupancy": 0.505
+      },
+      {
+        "region": "NORTH",
+        "wave": "W2",
+        "naive_rate": 0.103,
+        "model_predicted": 0.4392,
+        "true_occupancy": 0.48
+      },
+      {
+        "region": "NORTH",
+        "wave": "W3",
+        "naive_rate": 0.0958,
+        "model_predicted": 0.4163,
+        "true_occupancy": 0.455
+      },
+      {
+        "region": "SOUTH",
+        "wave": "W0",
+        "naive_rate": 0.1759,
+        "model_predicted": 0.5375,
+        "true_occupancy": 0.54
+      },
+      {
+        "region": "SOUTH",
+        "wave": "W1",
+        "naive_rate": 0.157,
+        "model_predicted": 0.546,
+        "true_occupancy": 0.555
+      },
+      {
+        "region": "SOUTH",
+        "wave": "W2",
+        "naive_rate": 0.2309,
+        "model_predicted": 0.5431,
+        "true_occupancy": 0.525
+      },
+      {
+        "region": "SOUTH",
+        "wave": "W3",
+        "naive_rate": 0.1977,
+        "model_predicted": 0.5304,
+        "true_occupancy": 0.525
+      }
+    ],
+    "BLIND": [
+      {
+        "region": "CENTRAL",
+        "wave": "W0",
+        "naive_rate": 0.1866,
+        "model_predicted": 0.5866
+      },
+      {
+        "region": "CENTRAL",
+        "wave": "W1",
+        "naive_rate": 0.1537,
+        "model_predicted": 0.5807
+      },
+      {
+        "region": "CENTRAL",
+        "wave": "W2",
+        "naive_rate": 0.1534,
+        "model_predicted": 0.4872
+      },
+      {
+        "region": "CENTRAL",
+        "wave": "W3",
+        "naive_rate": 0.1245,
+        "model_predicted": 0.4596
+      },
+      {
+        "region": "NORTH",
+        "wave": "W0",
+        "naive_rate": 0.1689,
+        "model_predicted": 0.5432
+      },
+      {
+        "region": "NORTH",
+        "wave": "W1",
+        "naive_rate": 0.1497,
+        "model_predicted": 0.5309
+      },
+      {
+        "region": "NORTH",
+        "wave": "W2",
+        "naive_rate": 0.1089,
+        "model_predicted": 0.4766
+      },
+      {
+        "region": "NORTH",
+        "wave": "W3",
+        "naive_rate": 0.0868,
+        "model_predicted": 0.4346
+      },
+      {
+        "region": "SOUTH",
+        "wave": "W0",
+        "naive_rate": 0.1718,
+        "model_predicted": 0.5465
+      },
+      {
+        "region": "SOUTH",
+        "wave": "W1",
+        "naive_rate": 0.1542,
+        "model_predicted": 0.5321
+      },
+      {
+        "region": "SOUTH",
+        "wave": "W2",
+        "naive_rate": 0.2263,
+        "model_predicted": 0.5333
+      },
+      {
+        "region": "SOUTH",
+        "wave": "W3",
+        "naive_rate": 0.1964,
+        "model_predicted": 0.5047
+      }
+    ]
+  }
+}

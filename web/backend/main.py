@@ -63,6 +63,7 @@ from services.adaption_service import (
     upload_hitl_jsonl,
 )
 from services.ecological_service import check_ecological_plausibility
+from routers.ghost_population import router as ghost_router
 
 
 UPLOADS_DIR = BACKEND_DIR / "uploads"
@@ -80,6 +81,7 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+app.include_router(ghost_router)
 
 # Lazy singletons
 _predictor: Optional[BeyondTheCanopyPredictor] = None
@@ -384,7 +386,8 @@ def _run_analysis_pipeline(
 
     has_geo = pred_out["context_prior_delta"]["has_geo"]
     has_time = pred_out["context_prior_delta"]["has_time"]
-    top_species = pred_out["top_predictions"][0]["species"] if pred_out["top_predictions"] else None
+    top_pred0 = pred_out["top_predictions"][0] if pred_out["top_predictions"] else {}
+    top_species = top_pred0.get("scientific_name") or top_pred0.get("species")
     gbif_summary = check_ecological_plausibility(
         species_label=top_species,
         lat=lat,
@@ -869,6 +872,10 @@ def get_clusters(db: Session = Depends(get_db)) -> Dict[str, Any]:
 class RegisterSpeciesRequest(BaseModel):
     species_name: str
     scientific_name: Optional[str] = ""
+    common_name: Optional[str] = ""
+    family: Optional[str] = ""
+    genus: Optional[str] = ""
+    taxonomic_rank: Optional[str] = "SPECIES"
     cluster_id: Optional[int] = None
     research_ids: Optional[List[str]] = None
     notes: Optional[str] = None
@@ -906,6 +913,10 @@ def register_species_endpoint(body: RegisterSpeciesRequest, db: Session = Depend
             species_name=body.species_name,
             fused_embeddings=embeddings,
             scientific_name=body.scientific_name or "",
+            common_name=body.common_name or "",
+            family=body.family or "",
+            genus=body.genus or "",
+            taxonomic_rank=body.taxonomic_rank or "SPECIES",
         )
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc

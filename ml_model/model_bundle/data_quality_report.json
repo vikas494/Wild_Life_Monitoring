@@ -1,11 +1,10 @@
 {
-  "initial_rows": 3310,
+  "initial_rows": 2830,
   "dropped_null_critical": 0,
   "dropped_exact_duplicates": 0,
-  "dropped_near_duplicates": 146,
+  "dropped_near_duplicates": 91,
   "dropped_corrupt_or_inaccurate_media": 3,
-  "null_geo_masked": 3285,
-  "null_time_masked": 3286,
-  "quarantined_mislabels_stage2": 15,
-  "final_clean_rows": 3146
+  "null_geo_masked": 2620,
+  "null_time_masked": 2620,
+  "quarantined_mislabels_stage2": 0
 }

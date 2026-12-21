@@ -36,6 +36,8 @@ def _resolve_taxon_query(species_label: str) -> str:
         esc_key = "esc_" + species_label[len("audio_"):]
         if esc_key in SPECIES_TO_GBIF_QUERY:
             return SPECIES_TO_GBIF_QUERY[esc_key]
+    if not species_label.startswith(("esc_", "audio_")) and "_" not in species_label:
+        return species_label.strip()
     cleaned = species_label.replace("esc_", "").replace("audio_", "").replace("_", " ").strip()
     return cleaned or species_label
 

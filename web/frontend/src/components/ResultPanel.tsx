@@ -202,21 +202,40 @@ export const ResultPanel: React.FC<Props> = ({
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
         <div className="bg-[#0e1a17] border border-slate-800 rounded-xl p-5">
           <h4 className="text-sm font-semibold text-slate-200 mb-3">Top-K Candidate Predictions</h4>
-          <div className="space-y-3">
-            {pred.top_predictions.map((tp) => (
-              <div key={tp.species}>
-                <div className="flex justify-between text-xs mb-1">
-                  <span className="font-mono text-slate-200">{tp.species}</span>
-                  <span className="text-slate-400">{(tp.probability * 100).toFixed(1)}%</span>
+          <div className="space-y-3.5">
+            {pred.top_predictions.map((tp) => {
+              const sci = tp.scientific_name || tp.species;
+              const lineageStr = tp.lineage ? tp.lineage.replace(/\s*>\s*/g, " › ") : "";
+              return (
+                <div key={`${tp.class_id}-${tp.species}`} className="space-y-1">
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      <span className="italic font-semibold text-white">{sci}</span>
+                      {tp.common_name && (
+                        <span className="text-slate-300">({tp.common_name})</span>
+                      )}
+                      {tp.taxonomic_rank && (
+                        <span className="text-[10px] px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-mono uppercase">
+                          {tp.taxonomic_rank}
+                        </span>
+                      )}
+                    </div>
+                    <span className="text-slate-300 font-mono">{(tp.probability * 100).toFixed(1)}%</span>
+                  </div>
+                  <div className="h-2 bg-slate-800 rounded-full overflow-hidden">
+                    <div
+                      className="h-full bg-emerald-500 rounded-full"
+                      style={{ width: `${Math.min(100, tp.probability * 100)}%` }}
+                    />
+                  </div>
+                  {lineageStr && (
+                    <div className="text-[11px] text-slate-400 truncate" title={lineageStr}>
+                      {lineageStr}
+                    </div>
+                  )}
                 </div>
-                <div className="h-2 bg-slate-800 rounded-full overflow-hidden">
-                  <div
-                    className="h-full bg-emerald-500 rounded-full"
-                    style={{ width: `${Math.min(100, tp.probability * 100)}%` }}
-                  />
-                </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
 
@@ -234,7 +253,10 @@ export const ResultPanel: React.FC<Props> = ({
                   <span className="font-mono text-slate-400">
                     {w.start_sec.toFixed(1)}s–{w.end_sec.toFixed(1)}s
                   </span>
-                  <span className="font-mono text-emerald-300">{w.top_species}</span>
+                  <span className="text-emerald-300">
+                    <em className="italic">{w.scientific_name || w.top_species}</em>
+                    {w.common_name ? <span className="text-slate-400"> ({w.common_name})</span> : null}
+                  </span>
                   <span className="text-slate-300">{(w.confidence * 100).toFixed(0)}%</span>
                   <span className="text-[11px] text-slate-400">{w.category}</span>
                 </div>

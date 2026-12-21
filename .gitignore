@@ -22,6 +22,10 @@ web/frontend/dist/
 web/backend/uploads/
 web/backend/exports/
 ml_model/model_bundle_backups/
+data/ghost_population/cleaned/field_audit_log.json
+PS2_THE_GHOST_POPULATION_Datasets_Final/
+PS2_THE_GHOST_POPULATION_Participant_Mission.pdf
+*.zip
 
 # OS / IDE
 .DS_Store

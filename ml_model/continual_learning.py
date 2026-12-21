@@ -58,6 +58,10 @@ def register_new_species(
     species_name: str,
     fused_embeddings: List[List[float]],
     scientific_name: str = "",
+    common_name: str = "",
+    family: str = "",
+    genus: str = "",
+    taxonomic_rank: str = "SPECIES",
 ) -> Dict[str, Any]:
     """
     Register a newly discovered species into the trained bundle:
@@ -83,8 +87,12 @@ def register_new_species(
         cfg = json.load(f)
 
     existing_species = {normalize_species_key(v) for v in cfg["id2species"].values()}
-    if species_key in existing_species:
-        raise ValueError(f"Species '{species_key}' already exists in id2species.")
+    existing_keys = {
+        normalize_species_key(v.get("species_key", ""))
+        for v in cfg.get("taxonomy_map", {}).values()
+    }
+    if species_key in existing_species or species_key in existing_keys:
+        raise ValueError(f"Species '{species_key}' already exists in model_config.")
 
     hidden_dim = int(cfg["hidden_dim"])
     embs_arr = np.asarray(fused_embeddings, dtype=np.float32)
@@ -150,15 +158,42 @@ def register_new_species(
 
     net.eval()
 
-    # 5. Update model_config.json
+    # 5. Update model_config.json (id2species + taxonomy_map)
     new_class_id = c_old
+    sci_name = scientific_name.strip() or species_name.strip()
+    comm_name = common_name.strip() or species_name.strip()
+    rank_val = taxonomic_rank.strip().upper() if taxonomic_rank.strip() else "SPECIES"
+    if rank_val not in {"SPECIES", "SUBSPECIES", "GENUS"}:
+        rank_val = "SPECIES"
+    inferred_genus = genus.strip() or (sci_name.split()[0] if sci_name else "")
+
     cfg["num_classes"] = c_old + 1
-    cfg["id2species"][str(new_class_id)] = species_key
+    cfg["id2species"][str(new_class_id)] = sci_name
+    tax_map = cfg.get("taxonomy_map", {})
+    tax_map[str(new_class_id)] = {
+        "species_key": species_key,
+        "scientific_name": sci_name,
+        "common_name": comm_name,
+        "kingdom": "Animalia",
+        "phylum": "",
+        "class": "",
+        "order": "",
+        "family": family.strip(),
+        "genus": inferred_genus,
+        "taxonomic_rank": rank_val,
+        "modality_primary": "multimodal",
+    }
+    cfg["taxonomy_map"] = tax_map
+
     reg_list = cfg.get("scientist_registered_species", [])
     reg_entry = {
         "class_id": new_class_id,
         "species_key": species_key,
-        "scientific_name": scientific_name.strip(),
+        "scientific_name": sci_name,
+        "common_name": comm_name,
+        "family": family.strip(),
+        "genus": inferred_genus,
+        "taxonomic_rank": rank_val,
         "sample_count": int(len(embs_arr)),
         "registered_at": datetime.now(timezone.utc).isoformat(),
     }
@@ -175,7 +210,9 @@ def register_new_species(
         "species_key": species_key,
         "class_id": new_class_id,
         "num_classes": cfg["num_classes"],
-        "scientific_name": scientific_name.strip(),
+        "scientific_name": sci_name,
+        "common_name": comm_name,
+        "taxonomic_rank": rank_val,
         "sample_count": int(len(embs_arr)),
         "backup_dir": str(backup_dir),
     }

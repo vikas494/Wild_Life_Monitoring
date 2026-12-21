@@ -76,6 +76,10 @@ export const api = {
   registerSpecies: (body: {
     species_name: string;
     scientific_name?: string;
+    common_name?: string;
+    family?: string;
+    genus?: string;
+    taxonomic_rank?: string;
     cluster_id?: number;
     research_ids?: string[];
     notes?: string;
@@ -87,4 +91,52 @@ export const api = {
     }),
   registeredSpecies: () =>
     requestJson<{ total: number; items: any[] }>(`${API_BASE}/research/registered-species`),
+  ghostSummary: () => requestJson<any>(`${API_BASE}/ghost/summary`),
+  ghostPosteriors: (params: Record<string, string | number | undefined> = {}) => {
+    const qs = new URLSearchParams();
+    Object.entries(params).forEach(([k, v]) => {
+      if (v !== undefined && v !== "") qs.set(k, String(v));
+    });
+    return requestJson<{ total: number; items: any[] }>(`${API_BASE}/ghost/posteriors?${qs.toString()}`);
+  },
+  ghostTrajectories: (params: Record<string, string | number | undefined> = {}) => {
+    const qs = new URLSearchParams();
+    Object.entries(params).forEach(([k, v]) => {
+      if (v !== undefined && v !== "") qs.set(k, String(v));
+    });
+    return requestJson<{ total: number; category_counts: Record<string, number>; items: any[] }>(
+      `${API_BASE}/ghost/trajectories?${qs.toString()}`
+    );
+  },
+  ghostOptimize: (body: {
+    budget: number;
+    min_per_region: number;
+    pool: string;
+    w_uncertainty: number;
+    w_extinction: number;
+    w_bias_gap: number;
+    w_degradation: number;
+  }) =>
+    requestJson<any>(`${API_BASE}/ghost/optimize`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    }),
+  ghostRecompute: () => requestJson<any>(`${API_BASE}/ghost/recompute`, { method: "POST" }),
+  ghostFieldAuditUpdate: (body: {
+    site_id: string;
+    species_id: string;
+    detected: boolean;
+    model_score: number | null;
+    modality: string;
+    firmware: string;
+    active_minutes: number;
+    source_observation_id?: string | null;
+  }) =>
+    requestJson<any>(`${API_BASE}/ghost/field-audit-update`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    }),
+  ghostExportUrl: (artifact: string) => `${API_BASE}/ghost/export/${artifact}`,
 };

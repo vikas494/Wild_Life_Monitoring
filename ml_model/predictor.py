@@ -85,6 +85,9 @@ class BeyondTheCanopyPredictor:
         self.net, self.cfg, self.stats = load_bundle(str(self.bundle_dir), device=self.device)
 
         self.id2species: Dict[int, str] = {int(k): v for k, v in self.cfg["id2species"].items()}
+        self.taxonomy_map: Dict[int, Dict[str, Any]] = {
+            int(k): v for k, v in self.cfg.get("taxonomy_map", {}).items()
+        }
         self.num_classes = int(self.cfg["num_classes"])
         self.audio_dim = int(self.cfg["audio_dim"])
         self.img_dim = int(self.cfg["img_dim"])
@@ -96,6 +99,22 @@ class BeyondTheCanopyPredictor:
         self.unfamiliar_maha_thresh = float(self.stats["unfamiliar_maha_thresh"][0])
         if hasattr(self.stats, "close"):
             self.stats.close()
+
+    def _enrich_species(self, class_id: int) -> Dict[str, Any]:
+        """Return full taxonomic metadata for a class ID from taxonomy_map."""
+        tax = self.taxonomy_map.get(class_id, {})
+        sci = tax.get("scientific_name") or self.id2species.get(class_id, "unknown")
+        lineage_parts = [
+            tax[k] for k in ("kingdom", "phylum", "class", "order", "family", "genus") if tax.get(k)
+        ]
+        return {
+            "scientific_name": sci,
+            "common_name": tax.get("common_name") or "",
+            "family": tax.get("family") or "",
+            "genus": tax.get("genus") or "",
+            "taxonomic_rank": tax.get("taxonomic_rank") or "SPECIES",
+            "lineage": " > ".join(lineage_parts),
+        }
 
     def _mahalanobis(self, fused_vec: np.ndarray) -> Tuple[float, int]:
         """Compute minimum Mahalanobis distance to known class prototypes."""
@@ -218,12 +237,15 @@ class BeyondTheCanopyPredictor:
                 if win_cat == "AMBIGUOUS_CONFLICT":
                     conflict_votes += 1
 
+                win_tax = self._enrich_species(top_idx)
                 window_detections.append(
                     {
                         "window_index": win.get("window_index", idx),
                         "start_sec": win.get("start_sec", 0.0),
                         "end_sec": win.get("end_sec", 5.0),
                         "top_species": self.id2species[top_idx],
+                        "scientific_name": win_tax["scientific_name"],
+                        "common_name": win_tax["common_name"],
                         "confidence": round(top_conf, 4),
                         "bio_signal_prob": round(out["bio_prob"], 4),
                         "mahalanobis_distance": round(maha_w, 4),
@@ -296,16 +318,20 @@ class BeyondTheCanopyPredictor:
             quality_score=quality_score,
         )
 
-        # Top-k predictions
+        # Top-k predictions enriched with taxonomy_map
         sorted_indices = np.argsort(-agg_probs)[: min(top_k, self.num_classes)]
-        top_predictions = [
-            {
-                "species": self.id2species[int(i)],
-                "class_id": int(i),
-                "probability": round(float(agg_probs[i]), 4),
-            }
-            for i in sorted_indices
-        ]
+        top_predictions = []
+        for i in sorted_indices:
+            cid = int(i)
+            tax_info = self._enrich_species(cid)
+            top_predictions.append(
+                {
+                    "species": self.id2species[cid],
+                    "class_id": cid,
+                    "probability": round(float(agg_probs[i]), 4),
+                    **tax_info,
+                }
+            )
 
         modality_weights = {
             "audio": round(float(agg_weights[0]), 4),

@@ -1,0 +1,2360 @@
+{
+  "blind_plan": {
+    "pool": "BLIND",
+    "budget": 30.0,
+    "min_per_region": 2,
+    "sites_selected": 20,
+    "total_cost": 30,
+    "budget_remaining": 0.0,
+    "region_counts": {
+      "CENTRAL": 4,
+      "NORTH": 8,
+      "SOUTH": 8
+    },
+    "constraints_satisfied": true,
+    "total_voi": 10.5937,
+    "pct_pool_voi_captured": 37.66,
+    "selected_sites": [
+      {
+        "site_id": "SITE-113",
+        "region": "CENTRAL",
+        "split": "BLIND",
+        "audit_cost": 3,
+        "elevation_m": 839,
+        "voi_score": 0.6706,
+        "voi_per_cost": 0.2235,
+        "w3_weighted_uncertainty": 15.409,
+        "weighted_extinction_risk": 8.6369,
+        "n_extinctions": 5,
+        "n_ghosts": 2,
+        "n_phantoms": 0,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9998,
+            "p_w3": 0.4304,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.986,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.2095,
+            "p_w3": 0.7544,
+            "trend_category": "GENUINE_RECOVERY",
+            "entropy_w3": 0.8042,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.9648,
+            "p_w3": 0.174,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.6669,
+            "recommended_sensor": "dual_audio_camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy dual_audio_camera for SP07 (ground_mammal, wt=4) & SP04."
+      },
+      {
+        "site_id": "SITE-041",
+        "region": "CENTRAL",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1622,
+        "voi_score": 0.593,
+        "voi_per_cost": 0.593,
+        "w3_weighted_uncertainty": 14.599,
+        "weighted_extinction_risk": 4.9834,
+        "n_extinctions": 3,
+        "n_ghosts": 3,
+        "n_phantoms": 1,
+        "primary_mission_tag": "RECOVER_GHOST_POPULATION",
+        "target_species": [
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9995,
+            "p_w3": 0.4779,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9986,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.8874,
+            "p_w3": 0.407,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9749,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9601,
+            "p_w3": 0.4968,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 1.0,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: replace degraded sensor hardware (W3 outage rate 25%) & re-survey SP07 (ground_mammal, wt=4) & SP09."
+      },
+      {
+        "site_id": "SITE-040",
+        "region": "CENTRAL",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1596,
+        "voi_score": 0.5165,
+        "voi_per_cost": 0.5165,
+        "w3_weighted_uncertainty": 10.2839,
+        "weighted_extinction_risk": 5.9876,
+        "n_extinctions": 5,
+        "n_ghosts": 0,
+        "n_phantoms": 0,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.5912,
+            "p_w3": 0.2464,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.8055,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0146,
+            "p_w3": 0.1101,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.5001,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP08",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9999,
+            "p_w3": 0.2218,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.7635,
+            "recommended_sensor": "audio"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy camera for SP09 (nocturnal_mammal, wt=3) & SP07."
+      },
+      {
+        "site_id": "SITE-001",
+        "region": "CENTRAL",
+        "split": "BLIND",
+        "audit_cost": 2,
+        "elevation_m": 919,
+        "voi_score": 0.4572,
+        "voi_per_cost": 0.2286,
+        "w3_weighted_uncertainty": 10.3122,
+        "weighted_extinction_risk": 6.1792,
+        "n_extinctions": 3,
+        "n_ghosts": 3,
+        "n_phantoms": 0,
+        "primary_mission_tag": "RECOVER_GHOST_POPULATION",
+        "target_species": [
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9999,
+            "p_w3": 0.2942,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.8741,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.9163,
+            "p_w3": 0.3694,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9502,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9838,
+            "p_w3": 0.2761,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.8501,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: restore survey effort (-14% effort shift) & re-survey SP07 (ground_mammal, wt=4) & SP01."
+      },
+      {
+        "site_id": "SITE-114",
+        "region": "NORTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1491,
+        "voi_score": 0.7505,
+        "voi_per_cost": 0.7505,
+        "w3_weighted_uncertainty": 17.3994,
+        "weighted_extinction_risk": 7.2226,
+        "n_extinctions": 5,
+        "n_ghosts": 2,
+        "n_phantoms": 0,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.9479,
+            "p_w3": 0.1788,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.6774,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9068,
+            "p_w3": 0.6815,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9028,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0165,
+            "p_w3": 0.6882,
+            "trend_category": "GENUINE_RECOVERY",
+            "entropy_w3": 0.8953,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy dual_audio_camera for SP01 (canopy_bird, wt=3) & SP07."
+      },
+      {
+        "site_id": "SITE-062",
+        "region": "NORTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1071,
+        "voi_score": 0.7011,
+        "voi_per_cost": 0.7011,
+        "w3_weighted_uncertainty": 13.4033,
+        "weighted_extinction_risk": 8.1477,
+        "n_extinctions": 5,
+        "n_ghosts": 2,
+        "n_phantoms": 0,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.3175,
+            "p_w3": 0.4283,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.9851,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9999,
+            "p_w3": 0.1498,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.6093,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9847,
+            "p_w3": 0.3535,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9371,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy camera for SP04 (nocturnal_mammal, wt=4) & SP07."
+      },
+      {
+        "site_id": "SITE-039",
+        "region": "NORTH",
+        "split": "BLIND",
+        "audit_cost": 2,
+        "elevation_m": 947,
+        "voi_score": 0.582,
+        "voi_per_cost": 0.291,
+        "w3_weighted_uncertainty": 12.152,
+        "weighted_extinction_risk": 5.9342,
+        "n_extinctions": 3,
+        "n_ghosts": 1,
+        "n_phantoms": 2,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.9617,
+            "p_w3": 0.0467,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.2723,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.7051,
+            "p_w3": 0.6417,
+            "trend_category": "STABLE_PRESENT",
+            "entropy_w3": 0.9413,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.1065,
+            "p_w3": 0.0296,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.1923,
+            "recommended_sensor": "dual_audio_camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy dual_audio_camera for SP01 (canopy_bird, wt=3) & SP04."
+      },
+      {
+        "site_id": "SITE-047",
+        "region": "NORTH",
+        "split": "BLIND",
+        "audit_cost": 2,
+        "elevation_m": 1203,
+        "voi_score": 0.5536,
+        "voi_per_cost": 0.2768,
+        "w3_weighted_uncertainty": 12.2446,
+        "weighted_extinction_risk": 5.9607,
+        "n_extinctions": 5,
+        "n_ghosts": 0,
+        "n_phantoms": 0,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9997,
+            "p_w3": 0.1679,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.653,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.3781,
+            "p_w3": 0.1385,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.5802,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9608,
+            "p_w3": 0.5442,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9943,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy dual_audio_camera for SP07 (ground_mammal, wt=4) & SP01."
+      },
+      {
+        "site_id": "SITE-026",
+        "region": "NORTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 654,
+        "voi_score": 0.5363,
+        "voi_per_cost": 0.5363,
+        "w3_weighted_uncertainty": 13.785,
+        "weighted_extinction_risk": 2.1281,
+        "n_extinctions": 1,
+        "n_ghosts": 2,
+        "n_phantoms": 1,
+        "primary_mission_tag": "RECOVER_GHOST_POPULATION",
+        "target_species": [
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.9838,
+            "p_w3": 0.4878,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9996,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0098,
+            "p_w3": 0.1473,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.6029,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0037,
+            "p_w3": 0.1834,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.6874,
+            "recommended_sensor": "dual_audio_camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: replace degraded sensor hardware (W3 outage rate 25%) & re-survey SP09 (nocturnal_mammal, wt=3) & SP04."
+      },
+      {
+        "site_id": "SITE-015",
+        "region": "NORTH",
+        "split": "BLIND",
+        "audit_cost": 2,
+        "elevation_m": 809,
+        "voi_score": 0.5065,
+        "voi_per_cost": 0.2532,
+        "w3_weighted_uncertainty": 8.7943,
+        "weighted_extinction_risk": 8.4209,
+        "n_extinctions": 4,
+        "n_ghosts": 2,
+        "n_phantoms": 0,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9994,
+            "p_w3": 0.219,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.7583,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.2823,
+            "p_w3": 0.0213,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.1489,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9993,
+            "p_w3": 0.0513,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.2919,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy camera for SP04 (nocturnal_mammal, wt=4) & SP01."
+      },
+      {
+        "site_id": "SITE-004",
+        "region": "NORTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1882,
+        "voi_score": 0.4772,
+        "voi_per_cost": 0.4772,
+        "w3_weighted_uncertainty": 12.2957,
+        "weighted_extinction_risk": 3.2276,
+        "n_extinctions": 3,
+        "n_ghosts": 0,
+        "n_phantoms": 2,
+        "primary_mission_tag": "AUDIT_F2_PHANTOM_BIAS",
+        "target_species": [
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0124,
+            "p_w3": 0.4196,
+            "trend_category": "GENUINE_RECOVERY",
+            "entropy_w3": 0.9813,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.9989,
+            "p_w3": 0.362,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9443,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.2578,
+            "p_w3": 0.0572,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.3164,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: audit/calibrate Firmware F2 false positives (33% F2) targeting SP04 (nocturnal_mammal, wt=4) & SP01."
+      },
+      {
+        "site_id": "SITE-077",
+        "region": "NORTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1886,
+        "voi_score": 0.4004,
+        "voi_per_cost": 0.4004,
+        "w3_weighted_uncertainty": 11.6297,
+        "weighted_extinction_risk": 1.3504,
+        "n_extinctions": 1,
+        "n_ghosts": 2,
+        "n_phantoms": 2,
+        "primary_mission_tag": "RECOVER_GHOST_POPULATION",
+        "target_species": [
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0174,
+            "p_w3": 0.2236,
+            "trend_category": "GENUINE_RECOVERY",
+            "entropy_w3": 0.7667,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.0063,
+            "p_w3": 0.7409,
+            "trend_category": "GENUINE_RECOVERY",
+            "entropy_w3": 0.8254,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP08",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9639,
+            "p_w3": 0.8775,
+            "trend_category": "GHOST_POPULATION",
+            "entropy_w3": 0.5365,
+            "recommended_sensor": "audio"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: replace degraded sensor hardware (W3 outage rate 25%) & re-survey SP04 (nocturnal_mammal, wt=4) & SP09."
+      },
+      {
+        "site_id": "SITE-072",
+        "region": "SOUTH",
+        "split": "BLIND",
+        "audit_cost": 3,
+        "elevation_m": 2006,
+        "voi_score": 0.6598,
+        "voi_per_cost": 0.2199,
+        "w3_weighted_uncertainty": 11.3009,
+        "weighted_extinction_risk": 8.7466,
+        "n_extinctions": 4,
+        "n_ghosts": 3,
+        "n_phantoms": 1,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.9987,
+            "p_w3": 0.3241,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9088,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.8506,
+            "p_w3": 0.5989,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9716,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP05",
+            "guild": "understory_bird",
+            "conservation_weight": 2,
+            "p_w0": 0.9999,
+            "p_w3": 0.0063,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.0552,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy dual_audio_camera for SP01 (canopy_bird, wt=3) & SP04."
+      },
+      {
+        "site_id": "SITE-031",
+        "region": "SOUTH",
+        "split": "BLIND",
+        "audit_cost": 2,
+        "elevation_m": 2045,
+        "voi_score": 0.6236,
+        "voi_per_cost": 0.3118,
+        "w3_weighted_uncertainty": 8.434,
+        "weighted_extinction_risk": 10.6334,
+        "n_extinctions": 5,
+        "n_ghosts": 0,
+        "n_phantoms": 3,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9995,
+            "p_w3": 0.0126,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.0979,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP08",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9999,
+            "p_w3": 0.0768,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.3907,
+            "recommended_sensor": "audio"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9994,
+            "p_w3": 0.3654,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9471,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy dual_audio_camera for SP07 (ground_mammal, wt=4) & SP08."
+      },
+      {
+        "site_id": "SITE-099",
+        "region": "SOUTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 737,
+        "voi_score": 0.601,
+        "voi_per_cost": 0.601,
+        "w3_weighted_uncertainty": 13.7491,
+        "weighted_extinction_risk": 3.8458,
+        "n_extinctions": 1,
+        "n_ghosts": 2,
+        "n_phantoms": 0,
+        "primary_mission_tag": "RECOVER_GHOST_POPULATION",
+        "target_species": [
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.8295,
+            "p_w3": 0.165,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.646,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.1837,
+            "p_w3": 0.4231,
+            "trend_category": "GENUINE_RECOVERY",
+            "entropy_w3": 0.9829,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.286,
+            "p_w3": 0.4585,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.995,
+            "recommended_sensor": "dual_audio_camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: replace degraded sensor hardware (W3 outage rate 17%) & re-survey SP07 (ground_mammal, wt=4) & SP04."
+      },
+      {
+        "site_id": "SITE-088",
+        "region": "SOUTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1446,
+        "voi_score": 0.4669,
+        "voi_per_cost": 0.4669,
+        "w3_weighted_uncertainty": 8.9277,
+        "weighted_extinction_risk": 3.6577,
+        "n_extinctions": 2,
+        "n_ghosts": 2,
+        "n_phantoms": 2,
+        "primary_mission_tag": "AUDIT_F2_PHANTOM_BIAS",
+        "target_species": [
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0145,
+            "p_w3": 0.1392,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.5822,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP08",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9995,
+            "p_w3": 0.3841,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9609,
+            "recommended_sensor": "audio"
+          },
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.2444,
+            "p_w3": 0.5452,
+            "trend_category": "GENUINE_RECOVERY",
+            "entropy_w3": 0.9941,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: audit/calibrate Firmware F2 false positives (100% F2) targeting SP04 (nocturnal_mammal, wt=4) & SP08."
+      },
+      {
+        "site_id": "SITE-096",
+        "region": "SOUTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1691,
+        "voi_score": 0.4025,
+        "voi_per_cost": 0.4025,
+        "w3_weighted_uncertainty": 5.5856,
+        "weighted_extinction_risk": 6.317,
+        "n_extinctions": 2,
+        "n_ghosts": 1,
+        "n_phantoms": 1,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0094,
+            "p_w3": 0.149,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.6075,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9999,
+            "p_w3": 0.0105,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.0838,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9999,
+            "p_w3": 0.0184,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.1324,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy camera for SP04 (nocturnal_mammal, wt=4) & SP07."
+      },
+      {
+        "site_id": "SITE-009",
+        "region": "SOUTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1640,
+        "voi_score": 0.3791,
+        "voi_per_cost": 0.3791,
+        "w3_weighted_uncertainty": 3.4038,
+        "weighted_extinction_risk": 5.3674,
+        "n_extinctions": 2,
+        "n_ghosts": 0,
+        "n_phantoms": 3,
+        "primary_mission_tag": "AUDIT_F2_PHANTOM_BIAS",
+        "target_species": [
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0113,
+            "p_w3": 0.0318,
+            "trend_category": "PHANTOM_BOOM",
+            "entropy_w3": 0.2034,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9981,
+            "p_w3": 0.122,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.535,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.9948,
+            "p_w3": 0.0133,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.102,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: audit/calibrate Firmware F2 false positives (100% F2) targeting SP04 (nocturnal_mammal, wt=4) & SP03."
+      },
+      {
+        "site_id": "SITE-028",
+        "region": "SOUTH",
+        "split": "BLIND",
+        "audit_cost": 2,
+        "elevation_m": 1988,
+        "voi_score": 0.3778,
+        "voi_per_cost": 0.1889,
+        "w3_weighted_uncertainty": 9.8453,
+        "weighted_extinction_risk": 1.329,
+        "n_extinctions": 1,
+        "n_ghosts": 0,
+        "n_phantoms": 1,
+        "primary_mission_tag": "AUDIT_F2_PHANTOM_BIAS",
+        "target_species": [
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.0232,
+            "p_w3": 0.5822,
+            "trend_category": "GENUINE_RECOVERY",
+            "entropy_w3": 0.9804,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0351,
+            "p_w3": 0.9903,
+            "trend_category": "GENUINE_RECOVERY",
+            "entropy_w3": 0.0788,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9973,
+            "p_w3": 0.4748,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9982,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: audit/calibrate Firmware F2 false positives (100% F2) targeting SP09 (nocturnal_mammal, wt=3) & SP07."
+      },
+      {
+        "site_id": "SITE-083",
+        "region": "SOUTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1514,
+        "voi_score": 0.3383,
+        "voi_per_cost": 0.3383,
+        "w3_weighted_uncertainty": 6.2273,
+        "weighted_extinction_risk": 0.4031,
+        "n_extinctions": 0,
+        "n_ghosts": 0,
+        "n_phantoms": 4,
+        "primary_mission_tag": "AUDIT_F2_PHANTOM_BIAS",
+        "target_species": [
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0439,
+            "p_w3": 0.1301,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.5578,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0237,
+            "p_w3": 0.1316,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.5618,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.0035,
+            "p_w3": 0.017,
+            "trend_category": "PHANTOM_BOOM",
+            "entropy_w3": 0.1244,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: audit/calibrate Firmware F2 false positives (100% F2) targeting SP07 (ground_mammal, wt=4) & SP04."
+      }
+    ]
+  },
+  "all_plan": {
+    "pool": "ALL",
+    "budget": 30.0,
+    "min_per_region": 2,
+    "sites_selected": 25,
+    "total_cost": 30,
+    "budget_remaining": 0.0,
+    "region_counts": {
+      "CENTRAL": 6,
+      "NORTH": 11,
+      "SOUTH": 8
+    },
+    "constraints_satisfied": true,
+    "total_voi": 12.4293,
+    "pct_pool_voi_captured": 22.64,
+    "selected_sites": [
+      {
+        "site_id": "SITE-041",
+        "region": "CENTRAL",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1622,
+        "voi_score": 0.593,
+        "voi_per_cost": 0.593,
+        "w3_weighted_uncertainty": 14.599,
+        "weighted_extinction_risk": 4.9834,
+        "n_extinctions": 3,
+        "n_ghosts": 3,
+        "n_phantoms": 1,
+        "primary_mission_tag": "RECOVER_GHOST_POPULATION",
+        "target_species": [
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9995,
+            "p_w3": 0.4779,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9986,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.8874,
+            "p_w3": 0.407,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9749,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9601,
+            "p_w3": 0.4968,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 1.0,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: replace degraded sensor hardware (W3 outage rate 25%) & re-survey SP07 (ground_mammal, wt=4) & SP09."
+      },
+      {
+        "site_id": "SITE-105",
+        "region": "CENTRAL",
+        "split": "CAL",
+        "audit_cost": 1,
+        "elevation_m": 1790,
+        "voi_score": 0.5699,
+        "voi_per_cost": 0.5699,
+        "w3_weighted_uncertainty": 12.8162,
+        "weighted_extinction_risk": 4.847,
+        "n_extinctions": 3,
+        "n_ghosts": 1,
+        "n_phantoms": 0,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.1567,
+            "p_w3": 0.4534,
+            "trend_category": "GENUINE_RECOVERY",
+            "entropy_w3": 0.9937,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP05",
+            "guild": "understory_bird",
+            "conservation_weight": 2,
+            "p_w0": 0.9999,
+            "p_w3": 0.2819,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.858,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.7327,
+            "p_w3": 0.4773,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9985,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy camera for SP04 (nocturnal_mammal, wt=4) & SP05."
+      },
+      {
+        "site_id": "SITE-040",
+        "region": "CENTRAL",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1596,
+        "voi_score": 0.5165,
+        "voi_per_cost": 0.5165,
+        "w3_weighted_uncertainty": 10.2839,
+        "weighted_extinction_risk": 5.9876,
+        "n_extinctions": 5,
+        "n_ghosts": 0,
+        "n_phantoms": 0,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.5912,
+            "p_w3": 0.2464,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.8055,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0146,
+            "p_w3": 0.1101,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.5001,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP08",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9999,
+            "p_w3": 0.2218,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.7635,
+            "recommended_sensor": "audio"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy camera for SP09 (nocturnal_mammal, wt=3) & SP07."
+      },
+      {
+        "site_id": "SITE-084",
+        "region": "CENTRAL",
+        "split": "CAL",
+        "audit_cost": 1,
+        "elevation_m": 700,
+        "voi_score": 0.4766,
+        "voi_per_cost": 0.4766,
+        "w3_weighted_uncertainty": 7.4075,
+        "weighted_extinction_risk": 5.7876,
+        "n_extinctions": 3,
+        "n_ghosts": 3,
+        "n_phantoms": 2,
+        "primary_mission_tag": "AUDIT_F2_PHANTOM_BIAS",
+        "target_species": [
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.9637,
+            "p_w3": 0.0231,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.1584,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0912,
+            "p_w3": 0.0469,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.2732,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0229,
+            "p_w3": 0.0193,
+            "trend_category": "PHANTOM_BOOM",
+            "entropy_w3": 0.1375,
+            "recommended_sensor": "dual_audio_camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: audit/calibrate Firmware F2 false positives (33% F2) targeting SP01 (canopy_bird, wt=3) & SP04."
+      },
+      {
+        "site_id": "SITE-080",
+        "region": "CENTRAL",
+        "split": "CAL",
+        "audit_cost": 1,
+        "elevation_m": 753,
+        "voi_score": 0.4443,
+        "voi_per_cost": 0.4443,
+        "w3_weighted_uncertainty": 9.3704,
+        "weighted_extinction_risk": 3.5063,
+        "n_extinctions": 3,
+        "n_ghosts": 2,
+        "n_phantoms": 0,
+        "primary_mission_tag": "RECOVER_GHOST_POPULATION",
+        "target_species": [
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9891,
+            "p_w3": 0.6185,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9591,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.6605,
+            "p_w3": 0.9542,
+            "trend_category": "GHOST_POPULATION",
+            "entropy_w3": 0.2682,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.6448,
+            "p_w3": 0.3338,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9187,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: replace degraded sensor hardware (W3 outage rate 25%) & re-survey SP07 (ground_mammal, wt=4) & SP04."
+      },
+      {
+        "site_id": "SITE-018",
+        "region": "CENTRAL",
+        "split": "CAL",
+        "audit_cost": 1,
+        "elevation_m": 1147,
+        "voi_score": 0.3383,
+        "voi_per_cost": 0.3383,
+        "w3_weighted_uncertainty": 5.9108,
+        "weighted_extinction_risk": 2.4899,
+        "n_extinctions": 2,
+        "n_ghosts": 0,
+        "n_phantoms": 2,
+        "primary_mission_tag": "AUDIT_F2_PHANTOM_BIAS",
+        "target_species": [
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0251,
+            "p_w3": 0.0748,
+            "trend_category": "PHANTOM_BOOM",
+            "entropy_w3": 0.3834,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0104,
+            "p_w3": 0.1679,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.6528,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.0176,
+            "p_w3": 0.0018,
+            "trend_category": "PHANTOM_BOOM",
+            "entropy_w3": 0.0193,
+            "recommended_sensor": "dual_audio_camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: audit/calibrate Firmware F2 false positives (33% F2) targeting SP07 (ground_mammal, wt=4) & SP04."
+      },
+      {
+        "site_id": "SITE-114",
+        "region": "NORTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1491,
+        "voi_score": 0.7505,
+        "voi_per_cost": 0.7505,
+        "w3_weighted_uncertainty": 17.3994,
+        "weighted_extinction_risk": 7.2226,
+        "n_extinctions": 5,
+        "n_ghosts": 2,
+        "n_phantoms": 0,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.9479,
+            "p_w3": 0.1788,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.6774,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9068,
+            "p_w3": 0.6815,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9028,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0165,
+            "p_w3": 0.6882,
+            "trend_category": "GENUINE_RECOVERY",
+            "entropy_w3": 0.8953,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy dual_audio_camera for SP01 (canopy_bird, wt=3) & SP07."
+      },
+      {
+        "site_id": "SITE-062",
+        "region": "NORTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1071,
+        "voi_score": 0.7011,
+        "voi_per_cost": 0.7011,
+        "w3_weighted_uncertainty": 13.4033,
+        "weighted_extinction_risk": 8.1477,
+        "n_extinctions": 5,
+        "n_ghosts": 2,
+        "n_phantoms": 0,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.3175,
+            "p_w3": 0.4283,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.9851,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9999,
+            "p_w3": 0.1498,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.6093,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9847,
+            "p_w3": 0.3535,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9371,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy camera for SP04 (nocturnal_mammal, wt=4) & SP07."
+      },
+      {
+        "site_id": "SITE-039",
+        "region": "NORTH",
+        "split": "BLIND",
+        "audit_cost": 2,
+        "elevation_m": 947,
+        "voi_score": 0.582,
+        "voi_per_cost": 0.291,
+        "w3_weighted_uncertainty": 12.152,
+        "weighted_extinction_risk": 5.9342,
+        "n_extinctions": 3,
+        "n_ghosts": 1,
+        "n_phantoms": 2,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.9617,
+            "p_w3": 0.0467,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.2723,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.7051,
+            "p_w3": 0.6417,
+            "trend_category": "STABLE_PRESENT",
+            "entropy_w3": 0.9413,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.1065,
+            "p_w3": 0.0296,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.1923,
+            "recommended_sensor": "dual_audio_camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy dual_audio_camera for SP01 (canopy_bird, wt=3) & SP04."
+      },
+      {
+        "site_id": "SITE-119",
+        "region": "NORTH",
+        "split": "CAL",
+        "audit_cost": 2,
+        "elevation_m": 1760,
+        "voi_score": 0.5798,
+        "voi_per_cost": 0.2899,
+        "w3_weighted_uncertainty": 14.6457,
+        "weighted_extinction_risk": 2.4256,
+        "n_extinctions": 2,
+        "n_ghosts": 2,
+        "n_phantoms": 0,
+        "primary_mission_tag": "RECOVER_GHOST_POPULATION",
+        "target_species": [
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.1787,
+            "p_w3": 0.3345,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.9194,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0122,
+            "p_w3": 0.1496,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.6089,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.0055,
+            "p_w3": 0.2458,
+            "trend_category": "GENUINE_RECOVERY",
+            "entropy_w3": 0.8046,
+            "recommended_sensor": "dual_audio_camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: replace degraded sensor hardware (W3 outage rate 8%) & re-survey SP07 (ground_mammal, wt=4) & SP04."
+      },
+      {
+        "site_id": "SITE-055",
+        "region": "NORTH",
+        "split": "CAL",
+        "audit_cost": 2,
+        "elevation_m": 1196,
+        "voi_score": 0.5673,
+        "voi_per_cost": 0.2836,
+        "w3_weighted_uncertainty": 10.5709,
+        "weighted_extinction_risk": 5.7876,
+        "n_extinctions": 3,
+        "n_ghosts": 1,
+        "n_phantoms": 2,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0058,
+            "p_w3": 0.1363,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.5745,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.9999,
+            "p_w3": 0.1674,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.6517,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9999,
+            "p_w3": 0.0595,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.3256,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy camera for SP04 (nocturnal_mammal, wt=4) & SP01."
+      },
+      {
+        "site_id": "SITE-026",
+        "region": "NORTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 654,
+        "voi_score": 0.5363,
+        "voi_per_cost": 0.5363,
+        "w3_weighted_uncertainty": 13.785,
+        "weighted_extinction_risk": 2.1281,
+        "n_extinctions": 1,
+        "n_ghosts": 2,
+        "n_phantoms": 1,
+        "primary_mission_tag": "RECOVER_GHOST_POPULATION",
+        "target_species": [
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.9838,
+            "p_w3": 0.4878,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9996,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0098,
+            "p_w3": 0.1473,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.6029,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0037,
+            "p_w3": 0.1834,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.6874,
+            "recommended_sensor": "dual_audio_camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: replace degraded sensor hardware (W3 outage rate 25%) & re-survey SP09 (nocturnal_mammal, wt=3) & SP04."
+      },
+      {
+        "site_id": "SITE-004",
+        "region": "NORTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1882,
+        "voi_score": 0.4772,
+        "voi_per_cost": 0.4772,
+        "w3_weighted_uncertainty": 12.2957,
+        "weighted_extinction_risk": 3.2276,
+        "n_extinctions": 3,
+        "n_ghosts": 0,
+        "n_phantoms": 2,
+        "primary_mission_tag": "AUDIT_F2_PHANTOM_BIAS",
+        "target_species": [
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0124,
+            "p_w3": 0.4196,
+            "trend_category": "GENUINE_RECOVERY",
+            "entropy_w3": 0.9813,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.9989,
+            "p_w3": 0.362,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9443,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.2578,
+            "p_w3": 0.0572,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.3164,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: audit/calibrate Firmware F2 false positives (33% F2) targeting SP04 (nocturnal_mammal, wt=4) & SP01."
+      },
+      {
+        "site_id": "SITE-002",
+        "region": "NORTH",
+        "split": "CAL",
+        "audit_cost": 1,
+        "elevation_m": 772,
+        "voi_score": 0.4769,
+        "voi_per_cost": 0.4769,
+        "w3_weighted_uncertainty": 12.5409,
+        "weighted_extinction_risk": 2.43,
+        "n_extinctions": 1,
+        "n_ghosts": 4,
+        "n_phantoms": 1,
+        "primary_mission_tag": "RECOVER_GHOST_POPULATION",
+        "target_species": [
+          {
+            "species_id": "SP08",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9782,
+            "p_w3": 0.571,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9854,
+            "recommended_sensor": "audio"
+          },
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9999,
+            "p_w3": 0.8669,
+            "trend_category": "GHOST_POPULATION",
+            "entropy_w3": 0.5659,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.9839,
+            "p_w3": 0.8663,
+            "trend_category": "GHOST_POPULATION",
+            "entropy_w3": 0.5675,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: replace degraded sensor hardware (W3 outage rate 25%) & re-survey SP08 (amphibian, wt=2) & SP07."
+      },
+      {
+        "site_id": "SITE-077",
+        "region": "NORTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1886,
+        "voi_score": 0.4004,
+        "voi_per_cost": 0.4004,
+        "w3_weighted_uncertainty": 11.6297,
+        "weighted_extinction_risk": 1.3504,
+        "n_extinctions": 1,
+        "n_ghosts": 2,
+        "n_phantoms": 2,
+        "primary_mission_tag": "RECOVER_GHOST_POPULATION",
+        "target_species": [
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0174,
+            "p_w3": 0.2236,
+            "trend_category": "GENUINE_RECOVERY",
+            "entropy_w3": 0.7667,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.0063,
+            "p_w3": 0.7409,
+            "trend_category": "GENUINE_RECOVERY",
+            "entropy_w3": 0.8254,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP08",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9639,
+            "p_w3": 0.8775,
+            "trend_category": "GHOST_POPULATION",
+            "entropy_w3": 0.5365,
+            "recommended_sensor": "audio"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: replace degraded sensor hardware (W3 outage rate 25%) & re-survey SP04 (nocturnal_mammal, wt=4) & SP09."
+      },
+      {
+        "site_id": "SITE-064",
+        "region": "NORTH",
+        "split": "CAL",
+        "audit_cost": 1,
+        "elevation_m": 1665,
+        "voi_score": 0.3797,
+        "voi_per_cost": 0.3797,
+        "w3_weighted_uncertainty": 8.3769,
+        "weighted_extinction_risk": 1.9501,
+        "n_extinctions": 1,
+        "n_ghosts": 2,
+        "n_phantoms": 3,
+        "primary_mission_tag": "AUDIT_F2_PHANTOM_BIAS",
+        "target_species": [
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.4123,
+            "p_w3": 0.0405,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.2444,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0113,
+            "p_w3": 0.0292,
+            "trend_category": "PHANTOM_BOOM",
+            "entropy_w3": 0.1902,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.0048,
+            "p_w3": 0.0425,
+            "trend_category": "PHANTOM_BOOM",
+            "entropy_w3": 0.2536,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: audit/calibrate Firmware F2 false positives (33% F2) targeting SP07 (ground_mammal, wt=4) & SP04."
+      },
+      {
+        "site_id": "SITE-115",
+        "region": "NORTH",
+        "split": "CAL",
+        "audit_cost": 1,
+        "elevation_m": 1971,
+        "voi_score": 0.298,
+        "voi_per_cost": 0.298,
+        "w3_weighted_uncertainty": 6.9944,
+        "weighted_extinction_risk": 1.1729,
+        "n_extinctions": 1,
+        "n_ghosts": 2,
+        "n_phantoms": 1,
+        "primary_mission_tag": "RECOVER_GHOST_POPULATION",
+        "target_species": [
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0041,
+            "p_w3": 0.0877,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.4287,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP06",
+            "guild": "canopy_bird",
+            "conservation_weight": 1,
+            "p_w0": 0.9989,
+            "p_w3": 0.698,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.8837,
+            "recommended_sensor": "audio"
+          },
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0289,
+            "p_w3": 0.0733,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.3783,
+            "recommended_sensor": "dual_audio_camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: replace degraded sensor hardware (W3 outage rate 25%) & re-survey SP04 (nocturnal_mammal, wt=4) & SP06."
+      },
+      {
+        "site_id": "SITE-031",
+        "region": "SOUTH",
+        "split": "BLIND",
+        "audit_cost": 2,
+        "elevation_m": 2045,
+        "voi_score": 0.6236,
+        "voi_per_cost": 0.3118,
+        "w3_weighted_uncertainty": 8.434,
+        "weighted_extinction_risk": 10.6334,
+        "n_extinctions": 5,
+        "n_ghosts": 0,
+        "n_phantoms": 3,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9995,
+            "p_w3": 0.0126,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.0979,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP08",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9999,
+            "p_w3": 0.0768,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.3907,
+            "recommended_sensor": "audio"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9994,
+            "p_w3": 0.3654,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9471,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy dual_audio_camera for SP07 (ground_mammal, wt=4) & SP08."
+      },
+      {
+        "site_id": "SITE-099",
+        "region": "SOUTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 737,
+        "voi_score": 0.601,
+        "voi_per_cost": 0.601,
+        "w3_weighted_uncertainty": 13.7491,
+        "weighted_extinction_risk": 3.8458,
+        "n_extinctions": 1,
+        "n_ghosts": 2,
+        "n_phantoms": 0,
+        "primary_mission_tag": "RECOVER_GHOST_POPULATION",
+        "target_species": [
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.8295,
+            "p_w3": 0.165,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.646,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.1837,
+            "p_w3": 0.4231,
+            "trend_category": "GENUINE_RECOVERY",
+            "entropy_w3": 0.9829,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.286,
+            "p_w3": 0.4585,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.995,
+            "recommended_sensor": "dual_audio_camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: replace degraded sensor hardware (W3 outage rate 17%) & re-survey SP07 (ground_mammal, wt=4) & SP04."
+      },
+      {
+        "site_id": "SITE-068",
+        "region": "SOUTH",
+        "split": "CAL",
+        "audit_cost": 2,
+        "elevation_m": 1587,
+        "voi_score": 0.5575,
+        "voi_per_cost": 0.2788,
+        "w3_weighted_uncertainty": 10.3454,
+        "weighted_extinction_risk": 6.5544,
+        "n_extinctions": 3,
+        "n_ghosts": 0,
+        "n_phantoms": 2,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9993,
+            "p_w3": 0.3842,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.961,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP01",
+            "guild": "canopy_bird",
+            "conservation_weight": 3,
+            "p_w0": 0.8638,
+            "p_w3": 0.2926,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.872,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.7307,
+            "p_w3": 0.1422,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.59,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy dual_audio_camera for SP07 (ground_mammal, wt=4) & SP01."
+      },
+      {
+        "site_id": "SITE-088",
+        "region": "SOUTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1446,
+        "voi_score": 0.4669,
+        "voi_per_cost": 0.4669,
+        "w3_weighted_uncertainty": 8.9277,
+        "weighted_extinction_risk": 3.6577,
+        "n_extinctions": 2,
+        "n_ghosts": 2,
+        "n_phantoms": 2,
+        "primary_mission_tag": "AUDIT_F2_PHANTOM_BIAS",
+        "target_species": [
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0145,
+            "p_w3": 0.1392,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.5822,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP08",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9995,
+            "p_w3": 0.3841,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.9609,
+            "recommended_sensor": "audio"
+          },
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.2444,
+            "p_w3": 0.5452,
+            "trend_category": "GENUINE_RECOVERY",
+            "entropy_w3": 0.9941,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: audit/calibrate Firmware F2 false positives (100% F2) targeting SP04 (nocturnal_mammal, wt=4) & SP08."
+      },
+      {
+        "site_id": "SITE-096",
+        "region": "SOUTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1691,
+        "voi_score": 0.4025,
+        "voi_per_cost": 0.4025,
+        "w3_weighted_uncertainty": 5.5856,
+        "weighted_extinction_risk": 6.317,
+        "n_extinctions": 2,
+        "n_ghosts": 1,
+        "n_phantoms": 1,
+        "primary_mission_tag": "VERIFY_EXTINCTION",
+        "target_species": [
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0094,
+            "p_w3": 0.149,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.6075,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9999,
+            "p_w3": 0.0105,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.0838,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9999,
+            "p_w3": 0.0184,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.1324,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: verify habitat loss & deploy camera for SP04 (nocturnal_mammal, wt=4) & SP07."
+      },
+      {
+        "site_id": "SITE-009",
+        "region": "SOUTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1640,
+        "voi_score": 0.3791,
+        "voi_per_cost": 0.3791,
+        "w3_weighted_uncertainty": 3.4038,
+        "weighted_extinction_risk": 5.3674,
+        "n_extinctions": 2,
+        "n_ghosts": 0,
+        "n_phantoms": 3,
+        "primary_mission_tag": "AUDIT_F2_PHANTOM_BIAS",
+        "target_species": [
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0113,
+            "p_w3": 0.0318,
+            "trend_category": "PHANTOM_BOOM",
+            "entropy_w3": 0.2034,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP03",
+            "guild": "amphibian",
+            "conservation_weight": 2,
+            "p_w0": 0.9981,
+            "p_w3": 0.122,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.535,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.9948,
+            "p_w3": 0.0133,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.102,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: audit/calibrate Firmware F2 false positives (100% F2) targeting SP04 (nocturnal_mammal, wt=4) & SP03."
+      },
+      {
+        "site_id": "SITE-081",
+        "region": "SOUTH",
+        "split": "CAL",
+        "audit_cost": 1,
+        "elevation_m": 1533,
+        "voi_score": 0.3728,
+        "voi_per_cost": 0.3728,
+        "w3_weighted_uncertainty": 5.61,
+        "weighted_extinction_risk": 4.2539,
+        "n_extinctions": 1,
+        "n_ghosts": 0,
+        "n_phantoms": 4,
+        "primary_mission_tag": "AUDIT_F2_PHANTOM_BIAS",
+        "target_species": [
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0092,
+            "p_w3": 0.0449,
+            "trend_category": "PHANTOM_BOOM",
+            "entropy_w3": 0.2644,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.9999,
+            "p_w3": 0.0064,
+            "trend_category": "GENUINE_LOCAL_EXTINCTION",
+            "entropy_w3": 0.0559,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.0014,
+            "p_w3": 0.0185,
+            "trend_category": "PHANTOM_BOOM",
+            "entropy_w3": 0.1331,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: audit/calibrate Firmware F2 false positives (100% F2) targeting SP04 (nocturnal_mammal, wt=4) & SP07."
+      },
+      {
+        "site_id": "SITE-083",
+        "region": "SOUTH",
+        "split": "BLIND",
+        "audit_cost": 1,
+        "elevation_m": 1514,
+        "voi_score": 0.3383,
+        "voi_per_cost": 0.3383,
+        "w3_weighted_uncertainty": 6.2273,
+        "weighted_extinction_risk": 0.4031,
+        "n_extinctions": 0,
+        "n_ghosts": 0,
+        "n_phantoms": 4,
+        "primary_mission_tag": "AUDIT_F2_PHANTOM_BIAS",
+        "target_species": [
+          {
+            "species_id": "SP07",
+            "guild": "ground_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0439,
+            "p_w3": 0.1301,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.5578,
+            "recommended_sensor": "dual_audio_camera"
+          },
+          {
+            "species_id": "SP04",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 4,
+            "p_w0": 0.0237,
+            "p_w3": 0.1316,
+            "trend_category": "STABLE_ABSENT",
+            "entropy_w3": 0.5618,
+            "recommended_sensor": "camera"
+          },
+          {
+            "species_id": "SP09",
+            "guild": "nocturnal_mammal",
+            "conservation_weight": 3,
+            "p_w0": 0.0035,
+            "p_w3": 0.017,
+            "trend_category": "PHANTOM_BOOM",
+            "entropy_w3": 0.1244,
+            "recommended_sensor": "camera"
+          }
+        ],
+        "recommended_protocol": "Deploy field team: audit/calibrate Firmware F2 false positives (100% F2) targeting SP07 (ground_mammal, wt=4) & SP04."
+      }
+    ]
+  },
+  "strategy_comparison": [
+    {
+      "strategy": "milp_optimal_bias_corrected",
+      "sites_selected": 20,
+      "total_cost": 30,
+      "region_counts": {
+        "CENTRAL": 4,
+        "NORTH": 8,
+        "SOUTH": 8
+      },
+      "total_voi": 10.5937,
+      "total_extinction_risk_covered": 108.4792,
+      "total_uncertainty_covered": 219.7818,
+      "total_ghost_sites_covered": 13,
+      "voi_gain_vs_random_pct": 111.85,
+      "voi_gain_vs_naive_pct": 17.97
+    },
+    {
+      "strategy": "greedy_voi_per_cost",
+      "sites_selected": 20,
+      "total_cost": 30,
+      "region_counts": {
+        "CENTRAL": 4,
+        "NORTH": 8,
+        "SOUTH": 8
+      },
+      "total_voi": 10.5937,
+      "total_extinction_risk_covered": 108.4792,
+      "total_uncertainty_covered": 219.7818,
+      "total_ghost_sites_covered": 13,
+      "voi_gain_vs_random_pct": 111.85,
+      "voi_gain_vs_naive_pct": 17.97
+    },
+    {
+      "strategy": "uncertainty_only_milp",
+      "sites_selected": 19,
+      "total_cost": 30,
+      "region_counts": {
+        "CENTRAL": 5,
+        "NORTH": 9,
+        "SOUTH": 5
+      },
+      "total_voi": 10.1104,
+      "total_extinction_risk_covered": 94.5669,
+      "total_uncertainty_covered": 225.5394,
+      "total_ghost_sites_covered": 14,
+      "voi_gain_vs_random_pct": 102.18,
+      "voi_gain_vs_naive_pct": 12.59
+    },
+    {
+      "strategy": "naive_decline_chaser",
+      "sites_selected": 18,
+      "total_cost": 30,
+      "region_counts": {
+        "CENTRAL": 5,
+        "NORTH": 9,
+        "SOUTH": 4
+      },
+      "total_voi": 8.9798,
+      "total_extinction_risk_covered": 107.5814,
+      "total_uncertainty_covered": 178.7156,
+      "total_ghost_sites_covered": 11,
+      "voi_gain_vs_random_pct": 79.57,
+      "voi_gain_vs_naive_pct": -0.0
+    },
+    {
+      "strategy": "random_feasible_mean",
+      "sites_selected": 10.7,
+      "total_cost": 30.0,
+      "region_counts": {
+        "CENTRAL": 3.4,
+        "NORTH": 3.6,
+        "SOUTH": 3.7
+      },
+      "total_voi": 5.0007,
+      "total_extinction_risk_covered": 54.8244,
+      "total_uncertainty_covered": 99.4083,
+      "total_ghost_sites_covered": 6.4
+    }
+  ],
+  "pareto_frontier": [
+    {
+      "budget": 12,
+      "sites_selected": 12,
+      "actual_cost": 12,
+      "total_voi": 6.1627,
+      "pct_total_blind_voi_captured": 21.91,
+      "marginal_voi_per_unit": 0.5136
+    },
+    {
+      "budget": 16,
+      "sites_selected": 14,
+      "actual_cost": 16,
+      "total_voi": 7.3683,
+      "pct_total_blind_voi_captured": 26.19,
+      "marginal_voi_per_unit": 0.3014
+    },
+    {
+      "budget": 20,
+      "sites_selected": 16,
+      "actual_cost": 20,
+      "total_voi": 8.4284,
+      "pct_total_blind_voi_captured": 29.96,
+      "marginal_voi_per_unit": 0.265
+    },
+    {
+      "budget": 24,
+      "sites_selected": 18,
+      "actual_cost": 24,
+      "total_voi": 9.2633,
+      "pct_total_blind_voi_captured": 32.93,
+      "marginal_voi_per_unit": 0.2087
+    },
+    {
+      "budget": 28,
+      "sites_selected": 19,
+      "actual_cost": 28,
+      "total_voi": 10.216,
+      "pct_total_blind_voi_captured": 36.32,
+      "marginal_voi_per_unit": 0.2382
+    },
+    {
+      "budget": 30,
+      "sites_selected": 20,
+      "actual_cost": 30,
+      "total_voi": 10.5937,
+      "pct_total_blind_voi_captured": 37.66,
+      "marginal_voi_per_unit": 0.1889
+    },
+    {
+      "budget": 35,
+      "sites_selected": 21,
+      "actual_cost": 35,
+      "total_voi": 11.6561,
+      "pct_total_blind_voi_captured": 41.43,
+      "marginal_voi_per_unit": 0.2125
+    },
+    {
+      "budget": 40,
+      "sites_selected": 23,
+      "actual_cost": 40,
+      "total_voi": 12.5976,
+      "pct_total_blind_voi_captured": 44.78,
+      "marginal_voi_per_unit": 0.1883
+    },
+    {
+      "budget": 45,
+      "sites_selected": 25,
+      "actual_cost": 45,
+      "total_voi": 13.4883,
+      "pct_total_blind_voi_captured": 47.95,
+      "marginal_voi_per_unit": 0.1781
+    },
+    {
+      "budget": 50,
+      "sites_selected": 27,
+      "actual_cost": 50,
+      "total_voi": 14.3495,
+      "pct_total_blind_voi_captured": 51.01,
+      "marginal_voi_per_unit": 0.1722
+    }
+  ]
+}

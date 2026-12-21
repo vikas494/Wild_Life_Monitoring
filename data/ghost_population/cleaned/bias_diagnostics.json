@@ -1,0 +1,212 @@
+{
+  "by_region_wave": [
+    {
+      "region": "CENTRAL",
+      "wave": "W0",
+      "mean_active_minutes": 108.6417,
+      "sensor_outage_rate": 0.0312,
+      "f2_adoption_rate": 0.0,
+      "mean_noise_index": 0.3295,
+      "mean_canopy_fraction": 0.6372,
+      "mean_disturbance_index": 0.4586
+    },
+    {
+      "region": "CENTRAL",
+      "wave": "W1",
+      "mean_active_minutes": 107.2854,
+      "sensor_outage_rate": 0.0312,
+      "f2_adoption_rate": 0.0,
+      "mean_noise_index": 0.339,
+      "mean_canopy_fraction": 0.635,
+      "mean_disturbance_index": 0.439
+    },
+    {
+      "region": "CENTRAL",
+      "wave": "W2",
+      "mean_active_minutes": 52.9125,
+      "sensor_outage_rate": 0.0958,
+      "f2_adoption_rate": 0.3333,
+      "mean_noise_index": 0.3842,
+      "mean_canopy_fraction": 0.5398,
+      "mean_disturbance_index": 0.5352
+    },
+    {
+      "region": "CENTRAL",
+      "wave": "W3",
+      "mean_active_minutes": 49.4271,
+      "sensor_outage_rate": 0.1333,
+      "f2_adoption_rate": 0.3333,
+      "mean_noise_index": 0.3767,
+      "mean_canopy_fraction": 0.4566,
+      "mean_disturbance_index": 0.582
+    },
+    {
+      "region": "NORTH",
+      "wave": "W0",
+      "mean_active_minutes": 106.2688,
+      "sensor_outage_rate": 0.0479,
+      "f2_adoption_rate": 0.0,
+      "mean_noise_index": 0.3321,
+      "mean_canopy_fraction": 0.5928,
+      "mean_disturbance_index": 0.4034
+    },
+    {
+      "region": "NORTH",
+      "wave": "W1",
+      "mean_active_minutes": 110.8875,
+      "sensor_outage_rate": 0.0292,
+      "f2_adoption_rate": 0.0,
+      "mean_noise_index": 0.3449,
+      "mean_canopy_fraction": 0.6003,
+      "mean_disturbance_index": 0.4089
+    },
+    {
+      "region": "NORTH",
+      "wave": "W2",
+      "mean_active_minutes": 58.4979,
+      "sensor_outage_rate": 0.1625,
+      "f2_adoption_rate": 0.3333,
+      "mean_noise_index": 0.4561,
+      "mean_canopy_fraction": 0.5447,
+      "mean_disturbance_index": 0.4443
+    },
+    {
+      "region": "NORTH",
+      "wave": "W3",
+      "mean_active_minutes": 59.8292,
+      "sensor_outage_rate": 0.1688,
+      "f2_adoption_rate": 0.3333,
+      "mean_noise_index": 0.4619,
+      "mean_canopy_fraction": 0.4865,
+      "mean_disturbance_index": 0.5008
+    },
+    {
+      "region": "SOUTH",
+      "wave": "W0",
+      "mean_active_minutes": 108.8833,
+      "sensor_outage_rate": 0.0354,
+      "f2_adoption_rate": 0.0,
+      "mean_noise_index": 0.3294,
+      "mean_canopy_fraction": 0.6689,
+      "mean_disturbance_index": 0.3792
+    },
+    {
+      "region": "SOUTH",
+      "wave": "W1",
+      "mean_active_minutes": 107.8375,
+      "sensor_outage_rate": 0.0646,
+      "f2_adoption_rate": 0.0,
+      "mean_noise_index": 0.3456,
+      "mean_canopy_fraction": 0.6704,
+      "mean_disturbance_index": 0.3635
+    },
+    {
+      "region": "SOUTH",
+      "wave": "W2",
+      "mean_active_minutes": 113.8875,
+      "sensor_outage_rate": 0.0667,
+      "f2_adoption_rate": 1.0,
+      "mean_noise_index": 0.3674,
+      "mean_canopy_fraction": 0.6505,
+      "mean_disturbance_index": 0.3744
+    },
+    {
+      "region": "SOUTH",
+      "wave": "W3",
+      "mean_active_minutes": 113.5771,
+      "sensor_outage_rate": 0.0562,
+      "f2_adoption_rate": 1.0,
+      "mean_noise_index": 0.3827,
+      "mean_canopy_fraction": 0.6354,
+      "mean_disturbance_index": 0.3846
+    }
+  ],
+  "cal_naive_vs_true": [
+    {
+      "region": "CENTRAL",
+      "wave": "W0",
+      "naive_detection_rate": 0.1626,
+      "true_occupancy_rate": 0.5083
+    },
+    {
+      "region": "CENTRAL",
+      "wave": "W1",
+      "naive_detection_rate": 0.1553,
+      "true_occupancy_rate": 0.5163
+    },
+    {
+      "region": "CENTRAL",
+      "wave": "W2",
+      "naive_detection_rate": 0.1409,
+      "true_occupancy_rate": 0.44
+    },
+    {
+      "region": "CENTRAL",
+      "wave": "W3",
+      "naive_detection_rate": 0.1193,
+      "true_occupancy_rate": 0.4165
+    },
+    {
+      "region": "NORTH",
+      "wave": "W0",
+      "naive_detection_rate": 0.1587,
+      "true_occupancy_rate": 0.4985
+    },
+    {
+      "region": "NORTH",
+      "wave": "W1",
+      "naive_detection_rate": 0.1383,
+      "true_occupancy_rate": 0.5011
+    },
+    {
+      "region": "NORTH",
+      "wave": "W2",
+      "naive_detection_rate": 0.1007,
+      "true_occupancy_rate": 0.4759
+    },
+    {
+      "region": "NORTH",
+      "wave": "W3",
+      "naive_detection_rate": 0.0968,
+      "true_occupancy_rate": 0.4518
+    },
+    {
+      "region": "SOUTH",
+      "wave": "W0",
+      "naive_detection_rate": 0.1758,
+      "true_occupancy_rate": 0.5408
+    },
+    {
+      "region": "SOUTH",
+      "wave": "W1",
+      "naive_detection_rate": 0.1566,
+      "true_occupancy_rate": 0.5582
+    },
+    {
+      "region": "SOUTH",
+      "wave": "W2",
+      "naive_detection_rate": 0.2324,
+      "true_occupancy_rate": 0.5249
+    },
+    {
+      "region": "SOUTH",
+      "wave": "W3",
+      "naive_detection_rate": 0.1984,
+      "true_occupancy_rate": 0.5235
+    }
+  ],
+  "cal_firmware_performance": [
+    {
+      "firmware": "F1",
+      "n_observations": 19206,
+      "tpr": 0.2425,
+      "fpr": 0.0387
+    },
+    {
+      "firmware": "F2",
+      "n_observations": 7317,
+      "tpr": 0.2941,
+      "fpr": 0.0883
+    }
+  ]
+}

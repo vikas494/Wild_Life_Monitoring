@@ -51,6 +51,10 @@ def main() -> None:
             species_name="Nilgiri Pipit",
             fused_embeddings=embs,
             scientific_name="Anthus nilghiriensis",
+            common_name="Nilgiri Pipit",
+            family="Motacillidae",
+            genus="Anthus",
+            taxonomic_rank="SPECIES",
         )
         assert res["num_classes"] == c_before + 1
         assert res["species_key"] == "nilgiri_pipit"
@@ -59,7 +63,11 @@ def main() -> None:
         print("[3/4] Hot-reloading predictor and verifying old classes preserved...", flush=True)
         pred_after = BeyondTheCanopyPredictor(tmp_bundle)
         assert pred_after.num_classes == c_before + 1
-        assert pred_after.id2species[res["class_id"]] == "nilgiri_pipit"
+        assert pred_after.id2species[res["class_id"]] == "Anthus nilghiriensis"
+        tax_meta = pred_after._enrich_species(res["class_id"])
+        assert tax_meta["scientific_name"] == "Anthus nilghiriensis"
+        assert tax_meta["family"] == "Motacillidae"
+        assert tax_meta["taxonomic_rank"] == "SPECIES"
 
         with torch.no_grad():
             new_top_0 = int(torch.argmax(pred_after.net.species_head(proto_0), dim=-1).item())

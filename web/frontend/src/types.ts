@@ -8,6 +8,12 @@ export interface TopPrediction {
   species: string;
   class_id: number;
   probability: number;
+  scientific_name?: string;
+  common_name?: string;
+  family?: string;
+  genus?: string;
+  taxonomic_rank?: string;
+  lineage?: string;
 }
 
 export interface WindowDetection {
@@ -15,6 +21,8 @@ export interface WindowDetection {
   start_sec: number;
   end_sec: number;
   top_species: string;
+  scientific_name?: string;
+  common_name?: string;
   confidence: number;
   bio_signal_prob: number;
   mahalanobis_distance: number;

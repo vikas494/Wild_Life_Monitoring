@@ -1,7 +1,7 @@
 import json, numpy as np, torch, torch.nn as nn
 
 class BeyondTheCanopyNet(nn.Module):
-    def __init__(self, audio_dim=768, img_dim=512, ctx_dim=17, hidden_dim=256, num_classes=100):
+    def __init__(self, audio_dim=768, img_dim=512, ctx_dim=17, hidden_dim=256, num_classes=150):
         super().__init__()
         self.audio_proj = nn.Sequential(nn.Linear(audio_dim, hidden_dim), nn.LayerNorm(hidden_dim), nn.GELU(), nn.Dropout(0.2))
         self.img_proj   = nn.Sequential(nn.Linear(img_dim, hidden_dim), nn.LayerNorm(hidden_dim), nn.GELU(), nn.Dropout(0.2))
