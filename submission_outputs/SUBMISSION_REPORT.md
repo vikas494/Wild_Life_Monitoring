@@ -1,7 +1,7 @@
 # Beyond the Canopy — Ghost Population Offline Evaluation Report
 
-- **Generated (UTC):** `2026-12-21T20:07:46.156630+00:00`
-- **Offline Verified:** `True` (Runtime: `6.936s`)
+- **Generated (UTC):** `2026-12-24T18:34:15.470631+00:00`
+- **Offline Verified:** `True` (Runtime: `8.369s`)
 - **Zero-Leakage Check:** `PASS (0 BLIND labels used in training)`
 
 ## 1. Data Hygiene Summary

@@ -63,34 +63,127 @@ flowchart LR
 
 ---
 
-## 4. Reproducible 1-Command Run Guide
+## 4. Judge Setup & Running Instructions
 
-### A. 100% Offline Ghost Population Verification & Submission Pack
+### Prerequisites
+- **Python 3.11 or 3.12** (`pip` + `venv`)
+- **Node.js 18+ / 20+** (`npm`)
+- **Hardware:** ~12 GB RAM; runs cleanly on CPU (automatically uses CUDA if a GPU is available)
+- **Zero Mandatory Cloud Keys:** **Phase 2 (Ghost Population Lab + CLI)** runs **100% offline**. If `DATABASE_URL` or `ADAPTION_API_KEY` are omitted, the backend cleanly falls back to local SQLite (`local_dev.db`) and a deterministic scientific fallback report.
+
+---
+
+### Step 1 — First-Time Environment Setup
+
+**Windows (PowerShell):**
+```powershell
+# 1. Create virtual environment & install Python ML + Backend dependencies
+python -m venv web\backend\.venv
+.\web\backend\.venv\Scripts\python.exe -m pip install --upgrade pip
+.\web\backend\.venv\Scripts\python.exe -m pip install -r ml_model\requirements.txt -r requirements.txt
+
+# 2. Install Frontend dependencies
+cd web\frontend
+npm install
+cd ..\..
+
+# 3. Configure backend environment (all external keys optional)
+Copy-Item web\backend\.env.example web\backend\.env
+```
+
+**macOS / Linux (Bash):**
+```bash
+# 1. Create virtual environment & install Python ML + Backend dependencies
+python3 -m venv web/backend/.venv
+./web/backend/.venv/bin/python -m pip install --upgrade pip
+./web/backend/.venv/bin/python -m pip install -r ml_model/requirements.txt -r requirements.txt
+
+# 2. Install Frontend dependencies
+cd web/frontend && npm install && cd ../..
+
+# 3. Configure backend environment (all external keys optional)
+cp web/backend/.env.example web/backend/.env
+```
+
+*(Optional, recommended before uploading live audio/image files)* Pre-cache the frozen `AST` and `BioCLIP` backbones locally so the first upload responds quickly:
+```powershell
+.\web\backend\.venv\Scripts\python.exe ml_model\download_backbones.py
+```
+
+#### Environment Variables (`web/backend/.env`)
+| Variable | Purpose | Required? | Default / Fallback Behavior |
+| :--- | :--- | :---: | :--- |
+| `DATABASE_URL` | Neon PostgreSQL SSL URI | Optional | Falls back cleanly to `web/backend/local_dev.db` (SQLite) |
+| `ADAPTION_API_KEY` | Adaption Labs ecological report & JSONL key | Optional | Returns structured deterministic fallback report + copyable prompt |
+| `ADAPTION_BASE_URL` | Adaption inference base URL | Optional | Defaults to `https://api.prod.adaptionlabs.ai/api/v1` |
+| `ADAPTION_MODEL` | LLM model identifier | Optional | Defaults to `qwen3.5-397b` |
+| `ADAPTION_CHAT_URL` | UI quick-open Adaption Chat link | Optional | Defaults to `https://adaptationlabs.ai/app/chat` |
+| `FRONTEND_ORIGIN` | Allowed CORS origin | Optional | Defaults to `http://localhost:5173` |
+
+---
+
+### Step 2 — Run 100% Offline Evaluation & Full Integrity Suite (`< 10s`)
+
+Reproduce all standardized deliverables in `submission_outputs/` (`blind_occupancy_predictions.csv`, `all_occupancy_predictions.csv`, `blind_trend_classifications.csv`, `optimal_field_plan_blind_30units.csv`, `EVALUATION_PROOF.json`, `SUBMISSION_REPORT.md`):
 ```powershell
 .\web\backend\.venv\Scripts\python.exe -u run_all_offline.py
 ```
-Generates standardized deliverables in `submission_outputs/` (`blind_occupancy_predictions.csv`, `all_occupancy_predictions.csv`, `blind_trend_classifications.csv`, `optimal_field_plan_blind_30units.csv`, `EVALUATION_PROOF.json`, `SUBMISSION_REPORT.md`).
 
-### B. Full Integrity, Security, Test Suite & Frontend Build Audit
+Run AST syntax validation, secret-leak scan, `.gitignore` hygiene check, all 7 unit/API test suites, and frontend production TypeScript/Vite build (`npm run build`):
 ```powershell
 .\web\backend\.venv\Scripts\python.exe -u verify_submission_integrity.py
 ```
 
-### C. Launch Full-Stack Platform Locally
-1. **Configure Backend Env** (`web/backend/.env` from `web/backend/.env.example`):
-   - `DATABASE_URL` (Neon PostgreSQL SSL URL, or leave blank for local SQLite fallback)
-   - `ADAPTION_API_KEY`, `ADAPTION_BASE_URL=https://api.prod.adaptionlabs.ai/api/v1`, `ADAPTION_MODEL=qwen3.5-397b`
-2. **Terminal 1 — Backend (Port 8000):**
-   ```powershell
-   cd web\backend
-   .\.venv\Scripts\python.exe -m uvicorn main:app --host 0.0.0.0 --port 8000
-   ```
-3. **Terminal 2 — Frontend (Port 5173):**
-   ```powershell
-   cd web\frontend
-   npm run dev
-   ```
-Open **http://localhost:5173** and navigate to **Ghost Population Lab** (100% offline ready) or **Analyze / Field Upload**.
+*(On macOS/Linux, replace `.\web\backend\.venv\Scripts\python.exe` with `./web/backend/.venv/bin/python`.)*
+
+---
+
+### Step 3 — Launch the Full-Stack Platform (Backend + Frontend)
+
+Open **two terminals** from the repository root:
+
+**Terminal 1 — FastAPI Backend (must run from `web/backend/`):**
+```powershell
+cd web\backend
+.\.venv\Scripts\python.exe -m uvicorn main:app --host 0.0.0.0 --port 8000
+```
+*(macOS/Linux: `cd web/backend && ./.venv/bin/python -m uvicorn main:app --host 0.0.0.0 --port 8000`)*
+
+**Terminal 2 — React + Vite Frontend:**
+```powershell
+cd web\frontend
+npm run dev
+```
+
+Once both servers are running:
+- **Interactive Web Platform:** http://localhost:5173
+- **Backend Health Check (`v3-scientific-taxonomy`):** http://localhost:8000/api/health
+- **Interactive OpenAPI / Swagger Docs:** http://localhost:8000/docs
+
+---
+
+### Step 4 — Quick Judge Walkthrough Checklist
+
+1. **Mission 02 — Analyze / Field Upload:**
+   - Drag and drop an image/audio file (e.g., wildlife camera-trap photo, empty canopy background, or `ml_model/demo_samples/`).
+   - Leave GPS/Season blank to test missing-context resilience, or enter `India`, `11.41`, `76.69`, `monsoon`, `morning` to inspect **7-level Scientific Taxonomy**, **GBIF Ecological Plausibility**, **Patch-Occlusion Saliency / CLAHE / Mel-Spectrograms**, and **Adaption Labs** reasoning.
+   - Click **`Correct`**, **`Fix Label`**, or **`Not Possible → Send to Research`** to route observations into HITL stores.
+2. **Unknown Biological Clusters & Live Continual Learning:**
+   - Open **`Unknown Clusters`** → click **`Recompute Clusters`** (`HDBSCAN` + `UMAP`/`PCA`) → click **`Register as New Species`** on a biological cluster to expand `BeyondTheCanopyNet` (`C → C+1`) live with zero full retraining.
+3. **Model & Data Hygiene Audit:**
+   - Open **`Model & Data Audit`** to verify real validation metrics (`Val Macro-F1: 0.8914`, `Audio Val F1: 0.0`, `Noise Rejection: 0.9983`) without inflated claims.
+4. **Bonus Mission — Ghost Population Lab (`100% OFFLINE READY`):**
+   - Open **`Ghost Population Lab`**:
+     - **A. Overview & Hygiene:** Inspect strict 5-fold `GroupKFold` metrics and expand the Forensic Hygiene card (`0` orphans, `443` zero-minute sensor outages preserved as `LLR = 0.0`).
+     - **B. Sampling Bias vs. Ecology:** Toggle `BLIND (60)` vs `CAL (60, Ground Truth)` to compare `CENTRAL` (genuine decline), `NORTH` (outage Ghost Population), and `SOUTH` (Firmware `F2` Phantom Boom).
+     - **C. Trajectory Explorer:** Filter the 600 `BLIND` pairs by `GHOST_POPULATION`, `PHANTOM_BOOM`, and `GENUINE_LOCAL_EXTINCTION`.
+     - **D. MILP Field Planner:** Adjust **Budget (`12..50`, default `30`)**, **Min Sites/Region**, and **VoI Weights** to re-solve HiGHS MILP live, or click **`Log Field Audit`** to test the **Closed-Loop Bayesian Field-Audit Bridge**.
+     - **E. Judge Export Pack & Recompute:** Download clean zero-leakage CSV/JSON exports or click **`Re-run Offline Pipeline`** to recompute Parts 1–4 live.
+
+### Troubleshooting
+- **Starting `uvicorn` from root fails with `No module named 'db'`:** Always `cd web/backend` first before running `uvicorn main:app`.
+- **Windows PowerShell `Activate.ps1` execution policy error:** Invoke Python directly via `.\web\backend\.venv\Scripts\python.exe` without running `Activate.ps1`.
+- **First audio/image inference takes ~10–15s on CPU:** `AST` and `BioCLIP` load on demand and immediately call `embedder.unload_all()` afterward to stay safe within 12 GB RAM.
 
 ---
 
